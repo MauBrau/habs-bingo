@@ -69,7 +69,7 @@
         {
             "name": "Guhle",
             "position": "Defenceman",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Hutson",
@@ -94,7 +94,7 @@
         {
             "name": "Matheson",
             "position": "Defenceman",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Newhook",
