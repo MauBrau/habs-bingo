@@ -14,7 +14,7 @@
         {
             "name": "Bolduc",
             "position": "Winger",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Beck",
@@ -69,7 +69,7 @@
         {
             "name": "Guhle",
             "position": "Defenceman",
-            "isActivePlayer": true
+            "isActivePlayer": false
         },
         {
             "name": "Hutson",
@@ -104,7 +104,7 @@
         {
             "name": "Reinbacher",
             "position": "Defenceman",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Slafkovsky",
