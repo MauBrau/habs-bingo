@@ -59,7 +59,7 @@
         {
             "name": "Engström",
             "position": "Defenceman",
-            "isActivePlayer": true
+            "isActivePlayer": false
         },
         {
             "name": "Evans",
@@ -104,7 +104,7 @@
         {
             "name": "Reinbacher",
             "position": "Defenceman",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Slafkovsky",
@@ -278,6 +278,22 @@
         },
         {
             "text": "2 assists on any goal",
+            "type": "Generic"
+        },        
+        {
+            "text": "Habs turnover",
+            "type": "Generic"
+        },       
+        {
+            "text": "Opponent turnover",
+            "type": "Generic"
+        },       
+        {
+            "text": "Habs win face-off",
+            "type": "Generic"
+        },        
+        {
+            "text": "Non-goalie Hab blocks a shot",
             "type": "Generic"
         },
         {
