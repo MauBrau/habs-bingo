@@ -59,7 +59,7 @@
         {
             "name": "Engström",
             "position": "Defenceman",
-            "isActivePlayer": true
+            "isActivePlayer": false
         },
         {
             "name": "Evans",
@@ -84,7 +84,7 @@
         {
             "name": "Kreider",
             "position": "Winger",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },  
         {
             "name": "Larkin",
@@ -104,7 +104,7 @@
         {
             "name": "Reinbacher",
             "position": "Defenceman",
-            "isActivePlayer": false
+            "isActivePlayer": true
         },
         {
             "name": "Slafkovsky",
@@ -119,7 +119,7 @@
         {
             "name": "Texier",
             "position": "Winger",
-            "isActivePlayer": true
+            "isActivePlayer": false
         },
         {
             "name": "Xhekaj",
